@@ -1,0 +1,10 @@
+# Virtual environment — never upload this
+.venv/
+
+# Environment variables — contains your DB password, never upload this
+.env
+
+# Python cache files — not needed
+__pycache__/
+*.pyc
+*.pyo
